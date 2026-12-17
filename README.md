@@ -2,10 +2,6 @@
 
 ![banner](https://capsule-render.vercel.app/api?type=waving&color=F9A8D4&height=180&section=header&text=hi%2C%20i'm%20stacy!&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=sysadmin%20%E2%9C%BF%20infrastructure%20%E2%9C%BF%20network%20security&descAlignY=62&descSize=16)
 
-### ˚ ɘ♡ɞ ˚ ˚ ɘ♡ɞ ˚
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-A78BFA?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/stacyah)
-
 ˗ˏˋ ♡ ˎˊ˗ ✿ ˗ˏˋ ♡ ˎˊ˗ ✿ ˗ˏˋ ♡ ˎˊ˗
 
 </div>
