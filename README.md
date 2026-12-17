@@ -2,9 +2,7 @@
 
 ![banner](https://capsule-render.vercel.app/api?type=waving&color=F9A8D4&height=180&section=header&text=hi%2C%20i'm%20stacy!&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=sysadmin%20%E2%9C%BF%20infrastructure%20%E2%9C%BF%20network%20security&descAlignY=62&descSize=16)
 
-### ˚ ɘ♡ɞ ˚ Stacy Hilliard ˚ ɘ♡ɞ ˚
-
-SysAdmin · Infrastructure · Network Security
+### ˚ ɘ♡ɞ ˚ ˚ ɘ♡ɞ ˚
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-A78BFA?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/stacyah)
 [![Email](https://img.shields.io/badge/EMAIL-F472B6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:stacyhilliardcontact@gmail.com)
@@ -13,18 +11,11 @@ SysAdmin · Infrastructure · Network Security
 
 </div>
 
-## about me ･ﾟ✧
-
-- ♡ sysadmin who loves infrastructure, network security, and hardware
-- ♡ currently building a homelab (IoT, servers/NAS, work-from-home VLANs)
-
-<div align="center">˗ˏˋ ♡ ˎˊ˗ ✿ ˗ˏˋ ♡ ˎˊ˗ ✿ ˗ˏˋ ♡ ˎˊ˗</div>
-
-## what i focus on ･ﾟ✧
+## what i'm working on lately ･ﾟ✧
 
 - ✿ network segmentation and VLAN design
 - ✿ SIEM and log management
-- ✿ switch hardening (SSH, SNMP, firmware baselining)
+- ✿ switch hardening
 - ✿ compliance-driven logging and audit readiness
 - ✿ runbooks and documentation
 
@@ -32,7 +23,7 @@ SysAdmin · Infrastructure · Network Security
 
 ## what i work with ･ﾟ✧
 
-**scripting**
+**scripts**
 
 ![Python](https://img.shields.io/badge/PYTHON-F472B6?style=for-the-badge&logo=python&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/POWERSHELL-A78BFA?style=for-the-badge&logo=powershell&logoColor=white)
@@ -40,7 +31,7 @@ SysAdmin · Infrastructure · Network Security
 ![SQL](https://img.shields.io/badge/SQL-A78BFA?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Flask](https://img.shields.io/badge/FLASK-F472B6?style=for-the-badge&logo=flask&logoColor=white)
 
-**security & monitoring**
+**security**
 
 ![Wazuh](https://img.shields.io/badge/WAZUH-F472B6?style=for-the-badge&logo=wazuh&logoColor=white)
 ![Fortinet](https://img.shields.io/badge/FORTINET-A78BFA?style=for-the-badge&logo=fortinet&logoColor=white)
@@ -48,7 +39,7 @@ SysAdmin · Infrastructure · Network Security
 ![Wireshark](https://img.shields.io/badge/WIRESHARK-A78BFA?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Splunk](https://img.shields.io/badge/SPLUNK-F472B6?style=for-the-badge&logo=splunk&logoColor=white)
 
-**infrastructure**
+**infra**
 
 ![Linux](https://img.shields.io/badge/LINUX-A78BFA?style=for-the-badge&logo=linux&logoColor=white)
 ![Windows Server](https://img.shields.io/badge/WINDOWS_SERVER-F472B6?style=for-the-badge&logo=windows&logoColor=white)
@@ -58,7 +49,7 @@ SysAdmin · Infrastructure · Network Security
 
 <div align="center">˗ˏˋ ♡ ˎˊ˗ ✿ ˗ˏˋ ♡ ˎˊ˗ ✿ ˗ˏˋ ♡ ˎˊ˗</div>
 
-## my builds ･ﾟ✧
+## some cool builds ･ﾟ✧
 
 | project | what it is |
 | --- | --- |
@@ -66,13 +57,6 @@ SysAdmin · Infrastructure · Network Security
 | [oci-wireguard](https://github.com/stacyah/oci-wireguard) | WireGuard VPN on Oracle Cloud |
 
 <div align="center">˗ˏˋ ♡ ˎˊ˗ ✿ ˗ˏˋ ♡ ˎˊ˗ ✿ ˗ˏˋ ♡ ˎˊ˗</div>
-
-## github snapshot ･ﾟ✧
-
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=stacyah&show_icons=true&hide_border=false&bg_color=FFF0F7&title_color=F472B6&text_color=6B4C7A&icon_color=A78BFA&border_color=F9C6E0)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=stacyah&layout=compact&bg_color=FFF0F7&title_color=F472B6&text_color=6B4C7A&border_color=F9C6E0)
 
 </div>
 
