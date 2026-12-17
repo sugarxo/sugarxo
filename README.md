@@ -5,7 +5,6 @@
 ### ˚ ɘ♡ɞ ˚ ˚ ɘ♡ɞ ˚
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-A78BFA?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/stacyah)
-[![Email](https://img.shields.io/badge/EMAIL-F472B6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:stacyhilliardcontact@gmail.com)
 
 ˗ˏˋ ♡ ˎˊ˗ ✿ ˗ˏˋ ♡ ˎˊ˗ ✿ ˗ˏˋ ♡ ˎˊ˗
 
@@ -55,10 +54,6 @@
 | --- | --- |
 | [raspberry-pi-security](https://github.com/stacyah/raspberry-pi-security) | motion detection on a Raspberry Pi with a Flask event UI and Splunk SIEM alerts |
 | [oci-wireguard](https://github.com/stacyah/oci-wireguard) | WireGuard VPN on Oracle Cloud |
-
-<div align="center">˗ˏˋ ♡ ˎˊ˗ ✿ ˗ˏˋ ♡ ˎˊ˗ ✿ ˗ˏˋ ♡ ˎˊ˗</div>
-
-</div>
 
 <div align="center">
 
