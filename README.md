@@ -30,12 +30,6 @@ Motion detection camera with a Flask web UI and Splunk alerting.
 
 <img src="https://img.shields.io/badge/python-BBF7D0?style=flat-square" alt="python" height="24"> <img src="https://img.shields.io/badge/flask-BBF7D0?style=flat-square" alt="flask" height="24"> <img src="https://img.shields.io/badge/opencv-BBF7D0?style=flat-square" alt="opencv" height="24"> <img src="https://img.shields.io/badge/splunk-BBF7D0?style=flat-square" alt="splunk" height="24">
 
-### [ad-automation](https://github.com/sugarxo/ad-automation)
-
-A Windows Server 2022 Active Directory lab that provisions itself.
-
-<img src="https://img.shields.io/badge/powershell-FBCFE8?style=flat-square" alt="powershell" height="24"> <img src="https://img.shields.io/badge/active_directory-FBCFE8?style=flat-square" alt="active directory" height="24"> <img src="https://img.shields.io/badge/gpo-FBCFE8?style=flat-square" alt="gpo" height="24">
-
 <br>
 
 ## what i work with
