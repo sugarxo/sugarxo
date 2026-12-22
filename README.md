@@ -1,62 +1,70 @@
 <div align="center">
 
-![banner](https://capsule-render.vercel.app/api?type=waving&color=F9A8D4&height=180&section=header&text=hi%2C%20i'm%20stacy!&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=sysadmin%20%E2%9C%BF%20infrastructure%20%E2%9C%BF%20network%20security&descAlignY=62&descSize=16)
+# hi there! ✿
 
-˗ˏˋ ♡ ˎˊ˗ ✿ ˗ˏˋ ♡ ˎˊ˗ ✿ ˗ˏˋ ♡ ˎˊ˗
+I work in IT support and systems administration, and I love learning ways to secure infrastructure and networks.
 
 </div>
 
-## what i'm working on lately ･ﾟ✧
+<br>
 
-- ✿ network segmentation and VLAN design
-- ✿ SIEM and log management
-- ✿ switch hardening
-- ✿ compliance-driven logging and audit readiness
-- ✿ runbooks and documentation
+## what i'm working on lately
 
-<div align="center">˗ˏˋ ♡ ˎˊ˗ ✿ ˗ˏˋ ♡ ˎˊ˗ ✿ ˗ˏˋ ♡ ˎˊ˗</div>
+- studying for Security+
+- strengthening my networking skills by scripting switch configs and planning a segmented home network
+- rebuilding [my website](https://fakefrog.com) to share my projects and notes on what i'm learning
 
-## what i work with ･ﾟ✧
+<br>
 
-**scripts**
+## projects
 
-![Python](https://img.shields.io/badge/PYTHON-F472B6?style=for-the-badge&logo=python&logoColor=white)
-![PowerShell](https://img.shields.io/badge/POWERSHELL-A78BFA?style=for-the-badge&logo=powershell&logoColor=white)
-![Bash](https://img.shields.io/badge/BASH-F472B6?style=for-the-badge&logo=gnubash&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-A78BFA?style=for-the-badge&logo=postgresql&logoColor=white)
-![Flask](https://img.shields.io/badge/FLASK-F472B6?style=for-the-badge&logo=flask&logoColor=white)
+### [oci-wireguard](https://github.com/sugarxo/oci-wireguard)
 
-**security**
+Self-hosted WireGuard VPN on Oracle Cloud, with install scripts and config templates.
 
-![Wazuh](https://img.shields.io/badge/WAZUH-F472B6?style=for-the-badge&logo=wazuh&logoColor=white)
-![Fortinet](https://img.shields.io/badge/FORTINET-A78BFA?style=for-the-badge&logo=fortinet&logoColor=white)
-![WireGuard](https://img.shields.io/badge/WIREGUARD-F472B6?style=for-the-badge&logo=wireguard&logoColor=white)
-![Wireshark](https://img.shields.io/badge/WIRESHARK-A78BFA?style=for-the-badge&logo=wireshark&logoColor=white)
-![Splunk](https://img.shields.io/badge/SPLUNK-F472B6?style=for-the-badge&logo=splunk&logoColor=white)
+<img src="https://img.shields.io/badge/wireguard-FBCFE8?style=flat-square" alt="wireguard" height="24"> <img src="https://img.shields.io/badge/bash-FBCFE8?style=flat-square" alt="bash" height="24"> <img src="https://img.shields.io/badge/ubuntu-FBCFE8?style=flat-square" alt="ubuntu" height="24">
 
-**infra**
+### [raspberry-pi-security](https://github.com/sugarxo/raspberry-pi-security)
 
-![Linux](https://img.shields.io/badge/LINUX-A78BFA?style=for-the-badge&logo=linux&logoColor=white)
-![Windows Server](https://img.shields.io/badge/WINDOWS_SERVER-F472B6?style=for-the-badge&logo=windows&logoColor=white)
-![Active Directory](https://img.shields.io/badge/ACTIVE_DIRECTORY-A78BFA?style=for-the-badge&logo=windows&logoColor=white)
-![Docker](https://img.shields.io/badge/DOCKER-F472B6?style=for-the-badge&logo=docker&logoColor=white)
-![Oracle Cloud](https://img.shields.io/badge/ORACLE_CLOUD-A78BFA?style=for-the-badge&logo=oracle&logoColor=white)
+Motion detection camera with a Flask web UI and Splunk alerting.
 
-<div align="center">˗ˏˋ ♡ ˎˊ˗ ✿ ˗ˏˋ ♡ ˎˊ˗ ✿ ˗ˏˋ ♡ ˎˊ˗</div>
+<img src="https://img.shields.io/badge/python-BBF7D0?style=flat-square" alt="python" height="24"> <img src="https://img.shields.io/badge/flask-BBF7D0?style=flat-square" alt="flask" height="24"> <img src="https://img.shields.io/badge/opencv-BBF7D0?style=flat-square" alt="opencv" height="24"> <img src="https://img.shields.io/badge/splunk-BBF7D0?style=flat-square" alt="splunk" height="24">
 
-## some cool builds ･ﾟ✧
+### [ad-automation](https://github.com/sugarxo/ad-automation)
 
-| project | what it is |
-| --- | --- |
-| [raspberry-pi-security](https://github.com/stacyah/raspberry-pi-security) | motion detection on a Raspberry Pi with a Flask event UI and Splunk SIEM alerts |
-| [oci-wireguard](https://github.com/stacyah/oci-wireguard) | WireGuard VPN on Oracle Cloud |
+A Windows Server 2022 Active Directory lab that provisions itself.
+
+<img src="https://img.shields.io/badge/powershell-FBCFE8?style=flat-square" alt="powershell" height="24"> <img src="https://img.shields.io/badge/active_directory-FBCFE8?style=flat-square" alt="active directory" height="24"> <img src="https://img.shields.io/badge/gpo-FBCFE8?style=flat-square" alt="gpo" height="24">
+
+<br>
+
+## what i work with
+
+<table>
+<tr>
+<td><b>scripts</b></td>
+<td><img src="https://img.shields.io/badge/Python-FBCFE8?style=flat-square" alt="Python" height="24"> <img src="https://img.shields.io/badge/PowerShell-FBCFE8?style=flat-square" alt="PowerShell" height="24"> <img src="https://img.shields.io/badge/Bash-FBCFE8?style=flat-square" alt="Bash" height="24"> <img src="https://img.shields.io/badge/Flask-FBCFE8?style=flat-square" alt="Flask" height="24"></td>
+</tr>
+<tr>
+<td><b>networking</b></td>
+<td><img src="https://img.shields.io/badge/Cisco_IOS-BBF7D0?style=flat-square" alt="Cisco IOS" height="24"> <img src="https://img.shields.io/badge/WireGuard-BBF7D0?style=flat-square" alt="WireGuard" height="24"> <img src="https://img.shields.io/badge/Wireshark-BBF7D0?style=flat-square" alt="Wireshark" height="24"> <img src="https://img.shields.io/badge/Nmap-BBF7D0?style=flat-square" alt="Nmap" height="24"></td>
+</tr>
+<tr>
+<td><b>security</b></td>
+<td><img src="https://img.shields.io/badge/Splunk-FBCFE8?style=flat-square" alt="Splunk" height="24"> <img src="https://img.shields.io/badge/Fortinet-FBCFE8?style=flat-square" alt="Fortinet" height="24"> <img src="https://img.shields.io/badge/Fail2ban-FBCFE8?style=flat-square" alt="Fail2ban" height="24"> <img src="https://img.shields.io/badge/UFW-FBCFE8?style=flat-square" alt="UFW" height="24"></td>
+</tr>
+<tr>
+<td><b>systems</b></td>
+<td><img src="https://img.shields.io/badge/Linux-BBF7D0?style=flat-square" alt="Linux" height="24"> <img src="https://img.shields.io/badge/Raspberry_Pi-BBF7D0?style=flat-square" alt="Raspberry Pi" height="24"> <img src="https://img.shields.io/badge/Active_Directory-BBF7D0?style=flat-square" alt="Active Directory" height="24"> <img src="https://img.shields.io/badge/Oracle_Cloud-BBF7D0?style=flat-square" alt="Oracle Cloud" height="24"></td>
+</tr>
+</table>
+
+<br>
 
 <div align="center">
 
-˗ˏˋ ♡ ˎˊ˗ ✿ ˗ˏˋ ♡ ˎˊ˗ ✿ ˗ˏˋ ♡ ˎˊ˗
+(っ◔◡◔)っ
 
-(っ◔◡◔)っ ♡ thanks for visiting! ♡
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=F9A8D4&height=120&section=footer)
+♡ thanks for visiting! byeeee!
 
 </div>
